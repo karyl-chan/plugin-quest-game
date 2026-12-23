@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.2.1](https://github.com/karyl-chan/plugin-quest-game/compare/v0.2.0...v0.2.1) (2026-12-23)
+
+
+### Bug Fixes
+
+* **deps:** bump vite to 6.4.6 for CVE-2026-140097 ([d289259](https://github.com/karyl-chan/plugin-quest-game/commit/d289259ab811a5361a0cba857ed635b52fb54d41))
+* **deps:** bump vite to 6.4.6 for CVE-2026-140097 ([94dd92a](https://github.com/karyl-chan/plugin-quest-game/commit/94dd92a8571d6277f67e737ad3096473a963be30))
+
 ## [0.2.0](https://github.com/karyl-chan/plugin-quest-game/compare/v0.1.0...v0.2.0) (2026-10-25)
 
 
